@@ -11,6 +11,6 @@
 		"check": "oxfmt && oxlint --fix"
 	},
 	"devDependencies": {
-		"wrangler": "^4.156.1"
+		"wrangler": "^4.167.0"
 	}
 }
