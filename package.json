@@ -8,7 +8,8 @@
 		"start": "wrangler pages dev",
 		"format": "oxfmt",
 		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"wrangler": "^4.167.0"
