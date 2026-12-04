@@ -12,6 +12,6 @@
 		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"wrangler": "^4.170.0"
+		"wrangler": "^4.171.0"
 	}
 }
